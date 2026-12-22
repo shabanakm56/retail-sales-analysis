@@ -10,7 +10,7 @@ Analysed 9,994 retail transaction lines to identify sales patterns, profitabilit
 - Technology is the most profitable category (145K profit)
 - Furniture earns very little profit (18K) despite high sales (742K); Tables and Bookcases make losses
 - Every order line with a discount above 40% made a loss
-- Sales are strongest from September to December
+- Sales peak in September, November and December
 - California and New York are the top 2 states by sales
 
 ## Project Structure
