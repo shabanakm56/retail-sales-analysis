@@ -16,7 +16,7 @@ Analysed 9,994 retail transaction lines to identify sales patterns, profitabilit
 ## Project Structure
 - `01_data_cleaning.ipynb` — data cleaning, EDA, visualizations and MySQL import
 - `superstore_clean.csv` — cleaned dataset
-- - `queries.sql` — 8 business SQL queries (MySQL)
+- `queries.sql` — 8 business SQL queries (MySQL)
 - `superstore_analysis.xlsx` — Excel pivot tables
 - `retail_sales_dashboard.pbix` — 4-page interactive Power BI dashboard
 
